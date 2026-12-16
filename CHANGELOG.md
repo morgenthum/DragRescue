@@ -4,6 +4,10 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) an
 
 ## [Unreleased]
 
+### Fixed
+
+- Show the menu bar icon and menu labels when starting in Observe only mode.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

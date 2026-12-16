@@ -181,10 +181,9 @@ final class MenuApp: NSObject, NSApplicationDelegate, NSMenuDelegate {
   }
 
   private func setRecovery(_ wanted: Bool) {
-    let previous = state
     state.refresh(wanted: wanted, trusted: AXIsProcessTrusted, enable: rescue.enable,
                   disable: rescue.disable)
-    if previous != state || mode.title.isEmpty { update() }
+    update()
   }
 
   private func updateCounts() {
