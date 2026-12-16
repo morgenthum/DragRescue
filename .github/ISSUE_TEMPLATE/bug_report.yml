@@ -1,0 +1,30 @@
+name: Report a problem
+description: Describe a missed drag, unexpected recovery or setup problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep raw system logs, window titles, private screenshots and identifying details out of the report.
+  - type: input
+    id: versions
+    attributes:
+      label: macOS version and build, DragRescue version and build
+      placeholder: macOS 27.2.1 (26B131), DragRescue 1.0.0 (6)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Affected app and version, mouse or trackpad, displays and other window tools
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and expected behavior
+      description: Include where you grabbed the window and what happened when you released the button.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Menu bar status and counters
+      description: Copy the mode and last result. Did Matches or Interventions change?

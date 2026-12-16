@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>DragRescue</title>
+  <defs>
+    <linearGradient id="tile" x1="0.16" y1="0" x2="0.78" y2="1">
+      <stop stop-color="#519fff"/>
+      <stop offset=".46" stop-color="#2464f5"/>
+      <stop offset="1" stop-color="#3630bc"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".66"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#152183" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#ddecff"/>
+    </linearGradient>
+    <linearGradient id="sky" x2=".85" y2="1">
+      <stop stop-color="#7ff2fc"/>
+      <stop offset=".55" stop-color="#35beff"/>
+      <stop offset="1" stop-color="#207bff"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#448aff"/>
+      <stop offset="1" stop-color="#3745e4"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#252735"/>
+      <stop offset="1" stop-color="#05060c"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <!-- Continuous corners with a 100-point optical inset. -->
+  <path fill="url(#tile)" stroke="url(#rim)" stroke-width="6"
+    d="M383 103H641C749 103 803 103 859 159S921 272 921 383V641C921 752 915 809 859 865S749 921 641 921H383C275 921 221 921 165 865S103 752 103 641V383C103 272 109 215 165 159S275 103 383 103Z"/>
+  <!-- The outline marks the window's previous position. -->
+  <rect x="202" y="352" width="512" height="404" rx="63" fill="#91dfff" fill-opacity=".12"
+    stroke="#c5eaff" stroke-opacity=".86" stroke-width="19" stroke-dasharray="43 40" stroke-linecap="round"/>
+  <rect x="294" y="271" width="514" height="395" rx="66" fill="#0c177e" opacity=".45" filter="url(#shadow)"/>
+  <rect x="292" y="244" width="520" height="402" rx="67" fill="url(#glass)" stroke="#fff" stroke-width="6"/>
+  <circle cx="353" cy="295" r="18" fill="#ff6059"/>
+  <circle cx="407" cy="295" r="18" fill="#ffba29"/>
+  <circle cx="461" cy="295" r="18" fill="#26ca43"/>
+  <path fill="url(#sky)" d="M315 345H789V580Q789 623 746 623H358Q315 623 315 580Z"/>
+  <path fill="url(#wave)" d="M315 570C482 536 531 382 789 382V580Q789 623 746 623H358Q315 623 315 580Z"/>
+  <path fill="#3430bd" opacity=".62" d="M419 623C584 589 626 481 789 468V580Q789 623 746 623Z"/>
+  <!-- Black arrow, with the vertical left edge of the Mac pointer. -->
+  <path d="M538 409V728L617 655L681 804L761 770L695 626H791Z" fill="#091855" opacity=".58" filter="url(#shadow)"/>
+  <path d="M534 389V708L613 635L677 784L757 750L691 606H787Z" fill="url(#ink)" stroke="#fff" stroke-width="21" stroke-linejoin="round"/>
+</svg>

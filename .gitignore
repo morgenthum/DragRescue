@@ -1,0 +1,37 @@
+# Builds and release packages
+/build/
+/dist/
+.build/
+DerivedData/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+DragRescue-*.zip
+DragRescue-*.zip.sha256
+
+# macOS and local IDE settings
+.DS_Store
+.idea/
+xcuserdata/
+*.xcuserstate
+.swiftpm/xcode/
+
+# Local diagnostics
+*.log
+*.logarchive/
+*.ndjson
+*.crash
+*.ips
+
+# Signing and local configuration
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.key
+*.keychain
+*.keychain-db
+*.mobileprovision
+*.provisionprofile
