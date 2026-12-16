@@ -6,10 +6,7 @@ A macOS menu bar app that moves stuck windows when WindowServer rejects a title 
 
 **macOS 27.2+ · Apple silicon**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/dragrescue-dark.png">
-  <img src="docs/dragrescue-light.png" width="820" alt="DragRescue menu in Observe only mode alongside settings for opening at login and enabling automatic recovery at launch.">
-</picture>
+<img src="docs/dragrescue-dark.png" width="820" alt="DragRescue menu in Observe only mode alongside settings for opening at login and enabling automatic recovery at launch.">
 
 ## Get started
 
